@@ -1,0 +1,54 @@
+# Dependencies
+node_modules/
+api/node_modules/
+worker/node_modules/
+
+# Environment variables (SENSITIVE!)
+.env
+.env.local
+.env.*.local
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Runtime data
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# Testing coverage
+coverage/
+.nyc_output/
+
+# Build outputs
+dist/
+build/
+
+# IDE and Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# OS files
+Thumbs.db
+Desktop.ini
+
+# Docker volumes (if any local data)
+postgres-data/
+redis-data/
+
+# Temporary files
+tmp/
+temp/
+
+# Docker
+docker-compose.override.yml
+docker-compose.yml
